@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Serenity Flow — Йога и осознанность</title>
+  <link rel="stylesheet" href="lendingCSS.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Serenity <span>Flow</span></a>
+      <nav class="nav">
+        <a href="#services">Практики</a>
+        <a href="#how">Как это работает</a>
+        <a href="#pricing">Тарифы</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#contact">Контакты</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" title="Светлая / Тёмная тема"></button>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="#services">Практики</a>
+    <a href="#how">Как это работает</a>
+    <a href="#pricing">Тарифы</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contact">Контакты</a>
+    <button class="theme-toggle" id="themeToggleMobile" aria-label="Переключить тему"></button>
+  </div>
+
+  <section class="vibe" id="hero">
+    <div class="vibe-content">
+      <p class="vibe-quote">«Тишина — это не пустота.<br>Это пространство, где рождается ясность.»</p>
+      <p class="vibe-author">— Serenity Flow</p>
+      <div style="display:flex; gap:16px; justify-content:center; flex-wrap:wrap;">
+        <a href="#pricing" class="btn btn-primary">Начать путь</a>
+        <a href="#services" class="btn btn-outline">Узнать больше</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="container">
+      <h2 class="section-title">Практики для тела и ума</h2>
+      <p class="section-subtitle">Три направления, которые помогают вернуть баланс, силу и внутренний покой в повседневной жизни.</p>
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2a5 5 0 0 1 5 5c0 2.5-2 4.5-5 8-3-3.5-5-5.5-5-8a5 5 0 0 1 5-5z"/><circle cx="12" cy="7" r="1.5"/></svg>
+          </div>
+          <h3>Хатха-йога</h3>
+          <p>Мягкая практика с акцентом на правильное дыхание, выравнивание и постепенное раскрытие тела. Подходит новичкам и тем, кто хочет замедлиться.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </div>
+          <h3>Медитация и осознанность</h3>
+          <p>Ежедневные сессии, которые учат наблюдать мысли без осуждения и возвращать внимание в настоящий момент. От 10 до 30 минут.</p>
+        </article>
+        <article class="card">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          </div>
+          <h3>Йога-нидра</h3>
+          <p>Глубокая практика осознанного расслабления. Помогает восстановить нервную систему, улучшить сон и снизить уровень тревоги.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="steps" id="how">
+    <div class="container">
+      <h2 class="section-title">Как начать</h2>
+      <p class="section-subtitle">Четыре простых шага, чтобы войти в практику и почувствовать изменения уже в первую неделю.</p>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Выберите тариф</h3>
+          <p>Определитесь с форматом: разовые занятия или абонемент.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>Запишитесь</h3>
+          <p>Оставьте заявку или напишите нам — мы подберём удобное время.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Приходите</h3>
+          <p>Первое занятие — с мягким знакомством с телом и дыханием.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Практикуйте</h3>
+          <p>Регулярность важнее интенсивности. Мы поддержим вас.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="container">
+      <h2 class="section-title">Тарифы</h2>
+      <p class="section-subtitle">Прозрачные цены без скрытых платежей. Выберите то, что подходит именно вам.</p>
+      <div class="pricing-grid">
+        <div class="price-card">
+          <h3>Разовое</h3>
+          <div class="price-amount">1 200 ₽ <span>/ занятие</span></div>
+          <p class="price-desc">Для тех, кто хочет попробовать</p>
+          <ul class="price-features">
+            <li>1 занятие любого направления</li>
+            <li>Коврик и реквизит</li>
+            <li>Чай после практики</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary" style="width:100%; justify-content:center;">Записаться</a>
+        </div>
+        <div class="price-card featured">
+          <div class="price-badge">Популярный</div>
+          <h3>Месяц</h3>
+          <div class="price-amount">6 900 ₽ <span>/ 8 занятий</span></div>
+          <p class="price-desc">Оптимальный ритм практики</p>
+          <ul class="price-features">
+            <li>8 занятий в месяц</li>
+            <li>Все направления</li>
+            <li>Доступ к записям медитаций</li>
+            <li>Личная консультация</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary" style="width:100%; justify-content:center;">Выбрать</a>
+        </div>
+        <div class="price-card">
+          <h3>Безлимит</h3>
+          <div class="price-amount">9 900 ₽ <span>/ месяц</span></div>
+          <p class="price-desc">Для глубокого погружения</p>
+          <ul class="price-features">
+            <li>Неограниченное число занятий</li>
+            <li>Все практики + воркшопы</li>
+            <li>Приоритетная запись</li>
+            <li>2 персональные сессии</li>
+          </ul>
+          <a href="#contact" class="btn btn-primary" style="width:100%; justify-content:center;">Выбрать</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="container">
+      <h2 class="section-title">Что говорят ученики</h2>
+      <p class="section-subtitle">Реальные истории людей, которые нашли в практике опору и спокойствие.</p>
+      <div class="reviews-grid">
+        <div class="review">
+          <div class="review-stars">★★★★★</div>
+          <p>«После трёх месяцев регулярных занятий я наконец высыпаюсь и перестала постоянно тревожиться. Пространство очень тёплое и поддерживающее.»</p>
+          <div class="review-author">
+            <div class="review-avatar">А</div>
+            <div>
+              <div class="review-name">Анна К.</div>
+              <div class="review-role">Маркетолог</div>
+            </div>
+          </div>
+        </div>
+        <div class="review">
+          <div class="review-stars">★★★★★</div>
+          <p>«Йога-нидра стала моим спасением в периоды сильной нагрузки. Рекомендую всем, кто работает с головой.»</p>
+          <div class="review-author">
+            <div class="review-avatar">Д</div>
+            <div>
+              <div class="review-name">Дмитрий С.</div>
+              <div class="review-role">Разработчик</div>
+            </div>
+          </div>
+        </div>
+        <div class="review">
+          <div class="review-stars">★★★★★</div>
+          <p>«Пришла с нулевым опытом. Преподаватели очень внимательные, объясняют всё спокойно. Теперь это часть моей недели.»</p>
+          <div class="review-author">
+            <div class="review-avatar">М</div>
+            <div>
+              <div class="review-name">Мария Л.</div>
+              <div class="review-role">Дизайнер</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="container">
+      <h2 class="section-title">Оставьте заявку</h2>
+      <p class="section-subtitle">Напишите нам — ответим в течение дня и поможем выбрать подходящий формат.</p>
+      <div class="form-wrapper">
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name">Имя *</label>
+            <input type="text" id="name" name="name" placeholder="Как к вам обращаться" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Сообщение</label>
+            <textarea id="message" name="message" placeholder="Расскажите, что вас интересует..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center;">Отправить</button>
+          <div class="form-msg" id="formMsg"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">Serenity <span style="color:#a0a8b0">Flow</span></a>
+          <p>Студия йоги и осознанности в центре города. Пространство, где можно замедлиться и услышать себя.</p>
+        </div>
+        <div>
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="#services">Практики</a></li>
+            <li><a href="#how">Как это работает</a></li>
+            <li><a href="#pricing">Тарифы</a></li>
+            <li><a href="#reviews">Отзывы</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="mailto:hello@serenityflow.ru">hello@serenityflow.ru</a></li>
+            <li><a href="tel:+79991234567">+7 (999) 123-45-67</a></li>
+            <li>Москва, ул. Примерная, 12</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Режим</h4>
+          <ul>
+            <li>Пн–Пт: 8:00 – 21:00</li>
+            <li>Сб–Вс: 10:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Serenity Flow. Все права защищены.</span>
+        <span>Сделано с вниманием к деталям</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const themeToggleMobile = document.getElementById('themeToggleMobile');
+    const html = document.documentElement;
+
+    function safeStorageGet(key) {
+      try {
+        return localStorage.getItem(key);
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function safeStorageSet(key, value) {
+      try {
+        localStorage.setItem(key, value);
+      } catch (e) {
+        
+      }
+    }
+
+    function setTheme(theme) {
+      html.setAttribute('data-theme', theme);
+      safeStorageSet('theme', theme);
+    }
+
+    function toggleTheme() {
+      const current = html.getAttribute('data-theme');
+      setTheme(current === 'dark' ? 'light' : 'dark');
+    }
+
+    const saved = safeStorageGet('theme');
+    if (saved) {
+      setTheme(saved);
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      setTheme('dark');
+    }
+
+    themeToggle.addEventListener('click', toggleTheme);
+    themeToggleMobile.addEventListener('click', toggleTheme);
+
+    const burger = document.getElementById('burger');
+    const mobileNav = document.getElementById('mobileNav');
+
+    burger.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+    });
+
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+      });
+    });
+
+    const form = document.getElementById('contactForm');
+    const formMsg = document.getElementById('formMsg');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      const name = form.name.value.trim();
+      const email = form.email.value.trim();
+
+      formMsg.className = 'form-msg';
+      formMsg.style.display = 'none';
+
+      if (!name || !email) {
+        formMsg.textContent = 'Пожалуйста, заполните имя и email.';
+        formMsg.classList.add('error');
+        formMsg.style.display = 'block';
+        return;
+      }
+
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!emailRegex.test(email)) {
+        formMsg.textContent = 'Введите корректный email.';
+        formMsg.classList.add('error');
+        formMsg.style.display = 'block';
+        return;
+      }
+
+      formMsg.textContent = 'Спасибо! Мы получили вашу заявку и скоро свяжемся.';
+      formMsg.classList.add('success');
+      formMsg.style.display = 'block';
+      form.reset();
+
+      setTimeout(() => {
+        formMsg.style.display = 'none';
+      }, 5000);
+    });
+
+    const sections = document.querySelectorAll('section[id]');
+    window.addEventListener('scroll', () => {
+      const scrollY = window.pageYOffset;
+      sections.forEach(sec => {
+        const top = sec.offsetTop - 100;
+        const height = sec.offsetHeight;
+        if (scrollY >= top && scrollY < top + height) {
+        }
+      });
+    });
+  </script>
+</body>
+</html>
