@@ -62,7 +62,7 @@
     }
 
     button, input, textarea {
-      font-family: inherit;
+      font-family: sans;
     }
 
     .container {
