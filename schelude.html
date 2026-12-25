@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Расписание — Serenity Flow</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Serenity <span>Flow</span></a>
+      <nav class="nav">
+        <a href="index.html#services">Практики</a>
+        <a href="schedule.html" class="active">Расписание</a>
+        <a href="index.html#pricing">Тарифы</a>
+        <a href="about.html">О студии</a>
+        <a href="index.html#contact">Контакты</a>
+        <button class="theme-toggle" id="themeToggle" aria-label="Переключить тему" title="Светлая / Тёмная тема"></button>
+      </nav>
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav">
+    <a href="index.html#services">Практики</a>
+    <a href="schedule.html">Расписание</a>
+    <a href="index.html#pricing">Тарифы</a>
+    <a href="about.html">О студии</a>
+    <a href="index.html#contact">Контакты</a>
+    <button class="theme-toggle" id="themeToggleMobile" aria-label="Переключить тему"></button>
+  </div>
+
+  <div class="page-hero">
+    <div class="container">
+      <h1>Расписание</h1>
+      <p>Актуальное расписание групповых занятий. Выберите удобный день и практику.</p>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="filters" id="filters">
+        <button class="filter-btn active" data-filter="all">Все</button>
+        <button class="filter-btn" data-filter="hatha">Хатха-йога</button>
+        <button class="filter-btn" data-filter="meditation">Медитация</button>
+        <button class="filter-btn" data-filter="nidra">Йога-нидра</button>
+      </div>
+
+      <div class="day-block" data-day="monday">
+        <h2 class="day-title">Понедельник</h2>
+        <div class="classes-list">
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">08:00</div>
+            <div class="class-info">
+              <h3>Утренняя хатха</h3>
+              <div class="class-meta">
+                <span>Елена Морозова</span>
+                <span>60 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="meditation">
+            <div class="class-time">12:30</div>
+            <div class="class-info">
+              <h3>Осознанность в обед</h3>
+              <div class="class-meta">
+                <span>Артём Волков</span>
+                <span>30 мин</span>
+                <span class="class-tag tag-meditation">Медитация</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">19:00</div>
+            <div class="class-info">
+              <h3>Вечерняя хатха</h3>
+              <div class="class-meta">
+                <span>Софья Иванова</span>
+                <span>75 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-block" data-day="tuesday">
+        <h2 class="day-title">Вторник</h2>
+        <div class="classes-list">
+          <div class="class-card" data-type="nidra">
+            <div class="class-time">10:00</div>
+            <div class="class-info">
+              <h3>Йога-нидра</h3>
+              <div class="class-meta">
+                <span>Артём Волков</span>
+                <span>45 мин</span>
+                <span class="class-tag tag-nidra">Нидра</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">18:30</div>
+            <div class="class-info">
+              <h3>Хатха для начинающих</h3>
+              <div class="class-meta">
+                <span>Елена Морозова</span>
+                <span>60 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="day-block" data-day="wednesday">
+        <h2 class="day-title">Среда</h2>
+        <div class="classes-list">
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">08:00</div>
+            <div class="class-info">
+              <h3>Утренняя хатха</h3>
+              <div class="class-meta">
+                <span>Софья Иванова</span>
+                <span>60 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="meditation">
+            <div class="class-time">13:00</div>
+            <div class="class-info">
+              <h3>Медитация на дыхании</h3>
+              <div class="class-meta">
+                <span>Артём Волков</span>
+                <span>25 мин</span>
+                <span class="class-tag tag-meditation">Медитация</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="nidra">
+            <div class="class-time">20:00</div>
+            <div class="class-info">
+              <h3>Вечерняя йога-нидра</h3>
+              <div class="class-meta">
+                <span>Артём Волков</span>
+                <span>50 мин</span>
+                <span class="class-tag tag-nidra">Нидра</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thursday -->
+      <div class="day-block" data-day="thursday">
+        <h2 class="day-title">Четверг</h2>
+        <div class="classes-list">
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">09:30</div>
+            <div class="class-info">
+              <h3>Мягкая хатха</h3>
+              <div class="class-meta">
+                <span>Елена Морозова</span>
+                <span>75 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">19:00</div>
+            <div class="class-info">
+              <h3>Вечерняя практика</h3>
+              <div class="class-meta">
+                <span>Софья Иванова</span>
+                <span>60 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Friday -->
+      <div class="day-block" data-day="friday">
+        <h2 class="day-title">Пятница</h2>
+        <div class="classes-list">
+          <div class="class-card" data-type="meditation">
+            <div class="class-time">12:00</div>
+            <div class="class-info">
+              <h3>Осознанность и тишина</h3>
+              <div class="class-meta">
+                <span>Артём Волков</span>
+                <span>40 мин</span>
+                <span class="class-tag tag-meditation">Медитация</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">18:00</div>
+            <div class="class-info">
+              <h3>Хатха + расслабление</h3>
+              <div class="class-meta">
+                <span>Елена Морозова</span>
+                <span>75 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Saturday -->
+      <div class="day-block" data-day="saturday">
+        <h2 class="day-title">Суббота</h2>
+        <div class="classes-list">
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">10:00</div>
+            <div class="class-info">
+              <h3>Утренняя хатха</h3>
+              <div class="class-meta">
+                <span>Софья Иванова</span>
+                <span>75 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="nidra">
+            <div class="class-time">12:00</div>
+            <div class="class-info">
+              <h3>Йога-нидра</h3>
+              <div class="class-meta">
+                <span>Артём Волков</span>
+                <span>50 мин</span>
+                <span class="class-tag tag-nidra">Нидра</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sunday -->
+      <div class="day-block" data-day="sunday">
+        <h2 class="day-title">Воскресенье</h2>
+        <div class="classes-list">
+          <div class="class-card" data-type="hatha">
+            <div class="class-time">11:00</div>
+            <div class="class-info">
+              <h3>Восстанавливающая практика</h3>
+              <div class="class-meta">
+                <span>Елена Морозова</span>
+                <span>60 мин</span>
+                <span class="class-tag tag-hatha">Хатха</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+          <div class="class-card" data-type="meditation">
+            <div class="class-time">13:00</div>
+            <div class="class-info">
+              <h3>Медитация выходного дня</h3>
+              <div class="class-meta">
+                <span>Артём Волков</span>
+                <span>35 мин</span>
+                <span class="class-tag tag-meditation">Медитация</span>
+              </div>
+            </div>
+            <a href="index.html#contact" class="btn btn-outline">Записаться</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="notes">
+        <h3>Важно знать</h3>
+        <ul>
+          <li>Запись желательна заранее — количество мест ограничено.</li>
+          <li>Приходите за 10–15 минут до начала, чтобы переодеться и настроиться.</li>
+          <li>Коврики и реквизит предоставляются. Можно принести свой коврик.</li>
+          <li>Отмена записи — не менее чем за 3 часа до занятия.</li>
+          <li>Расписание может меняться в праздничные дни — уточняйте в студии.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <h2 class="section-title">Не нашли удобное время?</h2>
+      <p class="section-subtitle" style="margin-bottom: 32px;">Напишите нам — подберём формат или расскажем о персональных занятиях.</p>
+      <a href="index.html#contact" class="btn btn-primary">Связаться</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">Serenity <span style="color:#a0a8b0">Flow</span></a>
+          <p>Студия йоги и осознанности в центре города. Пространство, где можно замедлиться и услышать себя.</p>
+        </div>
+        <div>
+          <h4>Навигация</h4>
+          <ul>
+            <li><a href="index.html#services">Практики</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="index.html#pricing">Тарифы</a></li>
+            <li><a href="about.html">О студии</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Контакты</h4>
+          <ul>
+            <li><a href="mailto:hello@serenityflow.ru">hello@serenityflow.ru</a></li>
+            <li><a href="tel:+79991234567">+7 (999) 123-45-67</a></li>
+            <li>Москва, ул. Примерная, 12</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Режим</h4>
+          <ul>
+            <li>Пн–Пт: 8:00 – 21:00</li>
+            <li>Сб–Вс: 10:00 – 18:00</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2025 Serenity Flow. Все права защищены.</span>
+        <span>Сделано с вниманием к деталям</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const themeToggleMobile = document.getElementById('themeToggleMobile');
+    const html = document.documentElement;
+
+    function safeStorageGet(key) {
+      try { return localStorage.getItem(key); } catch (e) { return null; }
+    }
+
+    function safeStorageSet(key, value) {
+      try { localStorage.setItem(key, value); } catch (e) {}
+    }
+
+    function setTheme(theme) {
+      html.setAttribute('data-theme', theme);
+      safeStorageSet('theme', theme);
+    }
+
+    function toggleTheme() {
+      const current = html.getAttribute('data-theme');
+      setTheme(current === 'dark' ? 'light' : 'dark');
+    }
+
+    const saved = safeStorageGet('theme');
+    if (saved) {
+      setTheme(saved);
+    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      setTheme('dark');
+    }
+
+    themeToggle.addEventListener('click', toggleTheme);
+    themeToggleMobile.addEventListener('click', toggleTheme);
+
+    const burger = document.getElementById('burger');
+    const mobileNav = document.getElementById('mobileNav');
+
+    burger.addEventListener('click', () => {
+      mobileNav.classList.toggle('open');
+    });
+
+    mobileNav.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileNav.classList.remove('open');
+      });
+    });
+
+    // Filter classes
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const classCards = document.querySelectorAll('.class-card');
+    const dayBlocks = document.querySelectorAll('.day-block');
+
+    filterBtns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterBtns.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+
+        classCards.forEach(card => {
+          if (filter === 'all' || card.dataset.type === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+
+        // Hide empty days
+        dayBlocks.forEach(day => {
+          const visible = day.querySelectorAll('.class-card:not(.hidden)');
+          if (visible.length === 0) {
+            day.classList.add('hidden');
+          } else {
+            day.classList.remove('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body>
+</html>
